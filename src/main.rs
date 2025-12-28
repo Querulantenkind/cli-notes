@@ -2,6 +2,7 @@ mod note;
 mod app;
 mod ui;
 mod highlighting;
+mod config;
 
 use app::App;
 use crossterm::{

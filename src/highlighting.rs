@@ -1,7 +1,7 @@
 use regex::Regex;
 use syntect::easy::HighlightLines;
 use syntect::parsing::SyntaxSet;
-use syntect::highlighting::{ThemeSet, Color};
+use syntect::highlighting::ThemeSet;
 use syntect::util::LinesWithEndings;
 
 pub struct SyntaxHighlighter {

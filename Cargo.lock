@@ -254,6 +254,7 @@ dependencies = [
  "ratatui",
  "regex",
  "serde",
+ "serde_json",
  "serde_yaml",
  "syntect",
  "termimad",
